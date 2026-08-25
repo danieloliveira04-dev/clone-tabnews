@@ -14,7 +14,7 @@ async function query(queryObject) {
     const result = await client.query(queryObject);
     return result;
   } catch(err) {
-    throw new err;
+    throw err;
   } finally {
     await client.end();
   }
