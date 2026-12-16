@@ -7,6 +7,7 @@ async function query(queryObject) {
     const result = await client.query(queryObject);
     return result;
   } catch(err) {
+    console.log(err);
     throw err;
   } finally {
     await client.end();
